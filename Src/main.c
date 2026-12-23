@@ -20,6 +20,7 @@ int main(void) {
   init_uart();
   init_dma();
   init_adc();
+  /*
   init_i2c();
   test_display();
   init_test_signal();
@@ -29,7 +30,7 @@ int main(void) {
       render_waveform(buf_state);
       buf_state = 0;
     }
-  }
+  }*/
 }
 // adc_buffer[256]: state=1;0-127;;state=2;128-255
 // map 4096v=>0y; 0v=>63y

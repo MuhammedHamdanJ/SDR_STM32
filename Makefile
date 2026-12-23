@@ -27,6 +27,7 @@ Src/uart.c \
 Src/i2c.c \
 Src/pwm.c \
 Src/adc.c \
+Src/DSP.c \
 Drivers/SSD1306/ssd1306.c \
 Drivers/SSD1306/ssd1306_fonts.c \
 Drivers/SSD1306/ssd1306_tests.c \

@@ -2,7 +2,7 @@
   {
     "file": "Src/main.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -32,13 +32,13 @@
       "-o",
       "build/main.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/main.o"
   },
   {
     "file": "Src/uart.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -68,13 +68,13 @@
       "-o",
       "build/uart.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/uart.o"
   },
   {
     "file": "Src/i2c.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -104,13 +104,49 @@
       "-o",
       "build/i2c.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/i2c.o"
+  },
+  {
+    "file": "Src/pwm.c",
+    "arguments": [
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "-c",
+      "-mcpu=cortex-m4",
+      "-mthumb",
+      "-mfpu=fpv4-sp-d16",
+      "-mfloat-abi=hard",
+      "-DUSE_NUCLEO_64",
+      "-DUSE_HAL_DRIVER",
+      "-DSTM32F446xx",
+      "-IInc",
+      "-IDrivers/STM32F4xx_HAL_Driver/Inc",
+      "-IDrivers/STM32F4xx_HAL_Driver/Inc/Legacy",
+      "-IDrivers/BSP/STM32F4xx-Nucleo",
+      "-IDrivers/CMSIS/Device/ST/STM32F4xx/Include",
+      "-IDrivers/CMSIS/Include",
+      "-IDrivers/SSD1306/",
+      "-Og",
+      "-Wall",
+      "-fdata-sections",
+      "-ffunction-sections",
+      "-g",
+      "-gdwarf-2",
+      "-MMD",
+      "-MP",
+      "-MFbuild/pwm.d",
+      "-Wa,-a,-ad,-alms=build/pwm.lst",
+      "Src/pwm.c",
+      "-o",
+      "build/pwm.o"
+    ],
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
+    "output": "build/pwm.o"
   },
   {
     "file": "Src/adc.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -140,13 +176,13 @@
       "-o",
       "build/adc.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/adc.o"
   },
   {
     "file": "Drivers/SSD1306/ssd1306.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -176,13 +212,85 @@
       "-o",
       "build/ssd1306.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/ssd1306.o"
+  },
+  {
+    "file": "Drivers/SSD1306/ssd1306_fonts.c",
+    "arguments": [
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "-c",
+      "-mcpu=cortex-m4",
+      "-mthumb",
+      "-mfpu=fpv4-sp-d16",
+      "-mfloat-abi=hard",
+      "-DUSE_NUCLEO_64",
+      "-DUSE_HAL_DRIVER",
+      "-DSTM32F446xx",
+      "-IInc",
+      "-IDrivers/STM32F4xx_HAL_Driver/Inc",
+      "-IDrivers/STM32F4xx_HAL_Driver/Inc/Legacy",
+      "-IDrivers/BSP/STM32F4xx-Nucleo",
+      "-IDrivers/CMSIS/Device/ST/STM32F4xx/Include",
+      "-IDrivers/CMSIS/Include",
+      "-IDrivers/SSD1306/",
+      "-Og",
+      "-Wall",
+      "-fdata-sections",
+      "-ffunction-sections",
+      "-g",
+      "-gdwarf-2",
+      "-MMD",
+      "-MP",
+      "-MFbuild/ssd1306_fonts.d",
+      "-Wa,-a,-ad,-alms=build/ssd1306_fonts.lst",
+      "Drivers/SSD1306/ssd1306_fonts.c",
+      "-o",
+      "build/ssd1306_fonts.o"
+    ],
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
+    "output": "build/ssd1306_fonts.o"
+  },
+  {
+    "file": "Drivers/SSD1306/ssd1306_tests.c",
+    "arguments": [
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "-c",
+      "-mcpu=cortex-m4",
+      "-mthumb",
+      "-mfpu=fpv4-sp-d16",
+      "-mfloat-abi=hard",
+      "-DUSE_NUCLEO_64",
+      "-DUSE_HAL_DRIVER",
+      "-DSTM32F446xx",
+      "-IInc",
+      "-IDrivers/STM32F4xx_HAL_Driver/Inc",
+      "-IDrivers/STM32F4xx_HAL_Driver/Inc/Legacy",
+      "-IDrivers/BSP/STM32F4xx-Nucleo",
+      "-IDrivers/CMSIS/Device/ST/STM32F4xx/Include",
+      "-IDrivers/CMSIS/Include",
+      "-IDrivers/SSD1306/",
+      "-Og",
+      "-Wall",
+      "-fdata-sections",
+      "-ffunction-sections",
+      "-g",
+      "-gdwarf-2",
+      "-MMD",
+      "-MP",
+      "-MFbuild/ssd1306_tests.d",
+      "-Wa,-a,-ad,-alms=build/ssd1306_tests.lst",
+      "Drivers/SSD1306/ssd1306_tests.c",
+      "-o",
+      "build/ssd1306_tests.o"
+    ],
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
+    "output": "build/ssd1306_tests.o"
   },
   {
     "file": "Src/tim2.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -212,13 +320,13 @@
       "-o",
       "build/tim2.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/tim2.o"
   },
   {
     "file": "Src/dma.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -248,13 +356,13 @@
       "-o",
       "build/dma.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/dma.o"
   },
   {
     "file": "Src/sys_clk.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -284,13 +392,13 @@
       "-o",
       "build/sys_clk.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/sys_clk.o"
   },
   {
     "file": "Src/stm32f4xx_it.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -320,13 +428,13 @@
       "-o",
       "build/stm32f4xx_it.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_it.o"
   },
   {
     "file": "Src/stm32f4xx_hal_msp.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -356,13 +464,13 @@
       "-o",
       "build/stm32f4xx_hal_msp.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_msp.o"
   },
   {
     "file": "Drivers/BSP/STM32F4xx-Nucleo/stm32f4xx_nucleo.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -392,13 +500,13 @@
       "-o",
       "build/stm32f4xx_nucleo.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_nucleo.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -428,13 +536,13 @@
       "-o",
       "build/stm32f4xx_hal_rcc.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_rcc.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -464,13 +572,13 @@
       "-o",
       "build/stm32f4xx_hal_i2c.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_i2c.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -500,13 +608,13 @@
       "-o",
       "build/stm32f4xx_hal_adc.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_adc.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -536,13 +644,13 @@
       "-o",
       "build/stm32f4xx_hal_uart.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_uart.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -572,13 +680,13 @@
       "-o",
       "build/stm32f4xx_hal_tim.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_tim.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -608,13 +716,13 @@
       "-o",
       "build/stm32f4xx_hal_tim_ex.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_tim_ex.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -644,13 +752,13 @@
       "-o",
       "build/stm32f4xx_hal_rcc_ex.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_rcc_ex.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -680,13 +788,13 @@
       "-o",
       "build/stm32f4xx_hal_flash.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_flash.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -716,13 +824,13 @@
       "-o",
       "build/stm32f4xx_hal_flash_ex.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_flash_ex.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -752,13 +860,13 @@
       "-o",
       "build/stm32f4xx_hal_flash_ramfunc.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_flash_ramfunc.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -788,13 +896,13 @@
       "-o",
       "build/stm32f4xx_hal_gpio.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_gpio.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -824,13 +932,13 @@
       "-o",
       "build/stm32f4xx_hal_dma_ex.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_dma_ex.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -860,13 +968,13 @@
       "-o",
       "build/stm32f4xx_hal_dma.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_dma.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -896,13 +1004,13 @@
       "-o",
       "build/stm32f4xx_hal_pwr.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_pwr.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -932,13 +1040,13 @@
       "-o",
       "build/stm32f4xx_hal_pwr_ex.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_pwr_ex.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -968,13 +1076,13 @@
       "-o",
       "build/stm32f4xx_hal_cortex.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_cortex.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -1004,13 +1112,13 @@
       "-o",
       "build/stm32f4xx_hal.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal.o"
   },
   {
     "file": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -1040,13 +1148,13 @@
       "-o",
       "build/stm32f4xx_hal_exti.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/stm32f4xx_hal_exti.o"
   },
   {
     "file": "Src/system_stm32f4xx.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -1076,13 +1184,13 @@
       "-o",
       "build/system_stm32f4xx.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/system_stm32f4xx.o"
   },
   {
     "file": "Src/sysmem.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -1112,13 +1220,13 @@
       "-o",
       "build/sysmem.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/sysmem.o"
   },
   {
     "file": "Src/syscalls.c",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-c",
       "-mcpu=cortex-m4",
       "-mthumb",
@@ -1148,13 +1256,13 @@
       "-o",
       "build/syscalls.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/syscalls.o"
   },
   {
     "file": "startup_stm32f446xx.s",
     "arguments": [
-      "/opt/stm32cubeclt/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
+      "/home/graves/dev/embedded/tools/st/stm32cubeclt_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc",
       "-x",
       "assembler-with-cpp",
       "-c",
@@ -1185,7 +1293,7 @@
       "-o",
       "build/startup_stm32f446xx.o"
     ],
-    "directory": "/home/graves/projects/Embedded/STM32/oscilloscope",
+    "directory": "/home/graves/dev/embedded/SDR_STM32",
     "output": "build/startup_stm32f446xx.o"
   }
 ]

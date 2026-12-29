@@ -12,7 +12,7 @@ typedef struct {
 
   float MA_sumI, MA_sumQ;
   float MA_bufI[MA_N], MA_bufQ[MA_N];
-  uint32_t idx;
+  uint16_t idx;
 } dsp_t;
 
 void dsp_init(dsp_t *d, float fs_hz, float offset_hz);

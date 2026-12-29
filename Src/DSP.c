@@ -39,7 +39,7 @@ void dsp_processAM(dsp_t *d, uint16_t *adc, uint16_t n, float *mag_out) {
     d->MA_sumQ += mQ - d->MA_bufQ[d->idx];
     d->MA_bufI[d->idx] = mI;
     d->MA_bufQ[d->idx] = mQ;
-    if (d->idx == MA_N) {
+    if (d->idx == (MA_N - 1)) {
       d->idx = 0;
     } else {
       d->idx++;

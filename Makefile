@@ -1,7 +1,7 @@
 ######################################
 # target
 ######################################
-TARGET = SDR
+TARGET = SDR_STM32
 
 ######################################
 # building variables
@@ -17,7 +17,7 @@ OPT = -Og
 # Build path
 BUILD_DIR = build
 
-######################################
+#####################################
 # source
 ######################################
 # C sources
@@ -25,7 +25,6 @@ C_SOURCES =  \
 Src/main.c \
 Src/uart.c \
 Src/i2c.c \
-Src/pwm.c \
 Src/adc.c \
 Src/DSP.c \
 Drivers/SSD1306/ssd1306.c \

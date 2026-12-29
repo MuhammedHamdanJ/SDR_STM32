@@ -17,6 +17,6 @@ typedef struct {
 
 void dsp_init(dsp_t *d, float fs_hz, float offset_hz);
 void dsp_set_offset(dsp_t *d, float offset_hz);
-void dsp_processAM(dsp_t *d, uint32_t *adc, uint32_t n, float *mag_out);
+void dsp_processAM(dsp_t *d, uint16_t *adc, uint16_t n, float *mag_out);
 // adc first 4 bits I, last 4 bits Q, n is size of half the buffer (since
 // circular buf with halfcplt)
